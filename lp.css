@@ -180,3 +180,9 @@ body.lbal-hide-annot .lbal-pin,body.lbal-hide-annot .lbal-legend ol,body.lbal-hi
 .bx-head{position:relative}
 .bx-intro>div,.bx-two>div,.bx-hero-grid>div,.bx-simu>div,.bx-final-grid>div{min-width:0}
 @media (max-width:900px){.bx-sticky-in{padding:10px 16px}.bx-sticky p{display:none}.bx-sticky .bx-btn{width:100%}.bx-head .lbal-pin{display:none}}
+.bx-narrow{max-width:760px}
+.bx-val{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.bx-val-i{border-radius:16px;padding:22px;background:#f4ebff;display:flex;flex-direction:column;gap:8px}
+.bx-val-i b{font-size:17px;color:#101828}.bx-val-i span{font-size:14.5px;line-height:22px;color:#475467}
+@media (max-width:900px){.bx-val{grid-template-columns:1fr}}
+body.lbal-hide-annot .lbal-legend{width:auto;padding:8px}
