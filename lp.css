@@ -18,3 +18,10 @@
 .lp-card.lp-buy span{color:#d1b5ff}
 .lp-cta{display:inline-flex;align-items:center;gap:8px;background:#e93fb9;color:#fff;border-radius:8px;padding:12px 20px;font-weight:600;font-size:14px;line-height:17px;text-decoration:none;margin-top:8px}
 @media (min-width:768px){.lp-steps{grid-template-columns:1fr 1fr}.lp-grid{grid-template-columns:1fr 1fr 1fr}.lp-h2{font-size:40px;line-height:48px}}
+.lbal-pin{width:26px;height:26px;border-radius:9999px;background:#863cff;color:#fff;font:600 13px/26px Poppins1,sans-serif;text-align:center;z-index:9998;box-shadow:0 0 0 3px #fff}
+.lbal-legend{position:fixed;right:16px;bottom:16px;width:340px;max-height:80vh;overflow:auto;background:#fff;border:1px solid #e3d3ff;border-radius:16px;box-shadow:0 12px 32px rgba(16,24,40,.18);padding:16px 18px;z-index:9999;font-family:Poppins1,sans-serif}
+.lbal-legend-title{font-weight:600;font-size:15px;color:#863cff;margin:8px 0}
+.lbal-legend ol{margin:0;padding-left:20px}.lbal-legend li{font-size:12.5px;line-height:19px;color:#101828;margin-bottom:7px}
+.lbal-legend-foot{font-size:11px;color:#98a2b3;margin:8px 0 0}
+.lbal-legend-toggle{border:1px solid #eaecf0;background:#f9fafb;border-radius:9999px;padding:6px 12px;font-size:12px;cursor:pointer;color:#101828}
+body.lbal-hide-annot .lbal-pin,body.lbal-hide-annot .lbal-legend ol,body.lbal-hide-annot .lbal-legend-title,body.lbal-hide-annot .lbal-legend-foot{display:none}
